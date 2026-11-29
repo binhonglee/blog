@@ -26,6 +26,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | [CRACI](https://craci.com/) | €10 one-time credit, no card | €0.004/min (~$0.0046)\*\* | 2x faster | Per-job VM, build-time SBOMs, egress policy, EU data, ARM64 at same price |
 | [Depot](http://depot.dev/) | ❌ None | $20 for 2,000 minutes, then $0.004/min | 30% faster, 10x faster cache | Docker-focused |
 | GitHub | 2,000 minutes/month | $0.006/min | Baseline | Official support |
+| [Lizard](https://lizard.build/ci) | 7-day trial with $5 of usage, card required | $0.00054/min\*\*\* | None claimed | Firecracker VM per job, cache disk kept between runs, per-second billing |
 | [Namespace](https://namespace.so/) | ❌ None | $0.004/min | 2x-10x faster | 250GB storage, SSH access |
 | [puzl.cloud](https://puzl.cloud/) | 400 vCPU-minutes/month, 800 GB-minutes/month | €0.00002/vCPU second + €0.000001/GB second | 2x faster | Fine grained per vCPU per GB RAM usage billing |
 | [Sengi](https://sengi.run/) | 3,000 minutes/month, no card | $0.001/min (Basic) | Basic: none claimed; Premium ($0.003/min) ~2x faster | Premium tier on Ryzen 9 7950X3D, caches included |
@@ -37,6 +38,8 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 _\* Tenki's 2vCPU runner only comes with 4GB RAM, so this is the price of their 4vCPU, 8GB runner._
 
 _\*\* CRACI's 2vCPU runner comes with 6GB RAM (3GB per vCPU), so there's no 2vCPU, 8GB option._
+
+_\*\*\* Lizard's 2vCPU runner (Small, $0.00027/min) only comes with 4GB RAM, so this is the price of their 4vCPU, 8GB runner (Medium). Lizard Pro is $19/month with $19 of usage included, about 35,000 Medium minutes._
 
 ### macOS Runners Comparison
 
@@ -110,6 +113,7 @@ _Note: This was initially released on **Sept 2nd 2025** but has since gained a l
 
 Nov 29th 2026
 - Added BuildPulse to linux runner
+- Added Lizard to linux runner
 
 Nov 27th 2026
 - Updated WarpBuild Windows pricing (2vCPU runner discontinued, now 4vCPU at $0.016/min) and speed to 3x
