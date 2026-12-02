@@ -7,7 +7,7 @@ aliases:
   - /gh_action_runner_alt/
 ---
 
-_Last Updated: Nov 29th 2026_
+_Last Updated: Dec 2nd 2026_
 
 A while ago, I wrote about my attempt and reasoning behind [managing my own fleet of self-hosted GitHub Action Runners](/blog/2025-04-25-self-hosted-github-runners/). I've since learnt that there are quite a few hosted alternative runners that are both faster and cheaper than GitHub's default runners. This article is just a quick summary of what I've found.
 
@@ -31,7 +31,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | [Sengi](https://sengi.run/) | 3,000 minutes/month, no card | $0.001/min (Basic) | Basic: none claimed; Premium ($0.003/min) ~2x faster | Premium tier on Ryzen 9 7950X3D, caches included |
 | [Skipbox](https://skipbox.dev/) | One-time trial: 7 days or 3,000 minutes, no card | $39/month flat (4vCPU, 16GB), unlimited minutes | Docker layers and package caches kept between jobs | Dedicated VM per account, fork PRs on a fresh VM |
 | [Tenki](https://tenki.cloud/) | $100 one-time credit | $0.008/min\* | 30% faster | Bundled AI Code Reviewer service |
-| [Ubicloud](https://www.ubicloud.com/) | ~1,250 minutes ($1 credit) | $0.0008/min | ~30% faster | Open source, Hetzner hardware |
+| [Ubicloud](https://www.ubicloud.com/) | ~1,250 minutes ($2.50 credit) | $0.00125/min | ~30% faster | Open source, Hetzner hardware |
 | [WarpBuild](https://www.warpbuild.com/) | ❌ None | $0.004/min | 2x faster | Unlimited concurrency |
 
 _\* Tenki's 2vCPU runner only comes with 4GB RAM, so this is the price of their 4vCPU, 8GB runner._
@@ -107,6 +107,9 @@ Obviously this is a rather simplistic view of the cost comparison (as well as th
 _Note: This was initially released on **Sept 2nd 2025** but has since gained a lot more traffic than I've expected so I decided to try my best in keeping this article upated. (This changelog section details dates whenever I make an edit. Or you could just lookup the commit history of this on GitHub through the "Source" linked at the bottom.)_
 
 ## Changelog
+
+Dec 2nd 2026
+- Updated Ubicloud pricing (2vCPU is now $0.00125/min, monthly credit is $2.50)
 
 Nov 29th 2026
 - Added BuildPulse to linux runner
