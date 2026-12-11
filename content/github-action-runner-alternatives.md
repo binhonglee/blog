@@ -26,6 +26,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | [CRACI](https://craci.com/) | €10 one-time credit, no card | €0.004/min (~$0.0046)\*\* | 2x faster | Per-job VM, build-time SBOMs, egress policy, EU data, ARM64 at same price |
 | [Depot](http://depot.dev/) | 7-day trial | $20 for 2,000 minutes, then $0.006/min | Up to 3x faster, 10x faster cache | Docker-focused |
 | GitHub | 2,000 minutes/month | $0.006/min | Baseline | Official support |
+| [InstaBox](https://instabox.sh/docs/use-cases/ci) | Free tier (1 concurrent 4vCPU, 8GB job) | $20/month ($20 credit), then $0.00057/min\*\*\* | None claimed | Per-job Firecracker microVM, per-second billing, snapshot warm starts |
 | [Namespace](https://namespace.so/) | 30-day trial | $0.004/min | 2x-10x faster | 250GB storage, SSH access |
 | [RunJob](https://runjob.eu/) | 400 vCPU-minutes/month, 800 GB-minutes/month | €0.00002/vCPU second + €0.000001/GB second | 2x faster | Fine grained per vCPU per GB RAM usage billing |
 | [Sengi](https://sengi.run/) | 3,000 credits/month, no card (3,000 Basic or 1,000 Premium minutes) | $0.001/min (Basic) | Basic: none claimed; Premium ($0.003/min) ~2x faster | Premium tier on Ryzen 9 7950X3D, caches included |
@@ -38,6 +39,8 @@ _\* Tenki's 2vCPU runner only comes with 4GB RAM, so this is the price of their 
 
 _\*\* CRACI's 2vCPU runner comes with 6GB RAM (3GB per vCPU), so there's no 2vCPU, 8GB option._
 
+_\*\*\* InstaBox's 8GB runner is `instabox-medium` (4vCPU, 8GB) at $0.034/hr ($0.00057/min), billed per second._
+
 ### macOS Runners Comparison
 
 | Provider | Free tier | Paid Pricing | Hardware | Performance | Special Features |
@@ -48,6 +51,7 @@ _\*\* CRACI's 2vCPU runner comes with 6GB RAM (3GB per vCPU), so there's no 2vCP
 | [Depot](http://depot.dev/) | 7-day trial | $20 for 100 minutes, then $0.08/min | M2 / M4 | Up to 3x faster, 10x faster cache | Docker-focused |
 | [GetMac](https://getmac.io/) | 100 minutes/month | ~$0.012/min | M4 Macs | 3x faster builds | SSH/VNC access, 100% renewable energy |
 | GitHub | 200 minutes/month | $0.062/min | Intel Mac + M2 Pro XL ($0.102/min) | Baseline | Official support |
+| [InstaBox](https://instabox.sh/docs/use-cases/ci) | ❌ None | $20/month ($20 credit), then $0.04/min | Apple Silicon (6 vCPU, 8GB) | None claimed | Per-second billing, no 24h min, Xcode 26.6 + 27.2, ~8s pre-warmed iOS simulators |
 | [Namespace](https://namespace.so/) | 30-day trial | $0.09/min | M5 Max (some M4 Pro) | Up to 3x faster | SSH/VNC access |
 | [Tenki](https://tenki.cloud/) | $100 one-time credit | $0.12/min\* | M4 Pro | 30% faster | Bundled AI Code Reviewer service |
 | [WarpBuild](https://www.warpbuild.com/) | ❌ None | $0.08/min | M4 Pro | 25% faster | Unlimited concurrency |
@@ -97,6 +101,8 @@ _Note (WarpBuild): WarpBuild's smallest Windows runner is 4vCPU, 16GB, so the ca
 _Note (CRACI): CRACI's 2vCPU runner only comes with 6GB RAM, and the calculator uses its USD price ($0.0046/min). The €10 one-time credit isn't counted as free minutes._
 
 _Note (Skipbox): Skipbox is not included in the widget as it uses flat monthly pricing ($39/month for plan S with unlimited minutes, 1 concurrent job) instead of per-minute billing. It gets cheaper the more minutes you run, so check out [their pricing page](https://skipbox.dev/pricing) to see where it breaks even for your usage._
+
+_Note (InstaBox): InstaBox's Pro plan ($20/month) includes $20 in usage credit (~35,087 minutes on 4vCPU, 8GB Linux at $0.00057/min, or 500 minutes on 6vCPU, 8GB macOS at $0.04/min), billed per second. Linux also has a free plan (1 concurrent job) not modeled in the calculator._
 
 ## Wrap up
 
