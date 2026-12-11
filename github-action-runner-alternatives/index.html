@@ -6,7 +6,7 @@
     
     <title>GitHub Action Runner Alternatives - BinHong Lee&#39;s Blog</title>
     
-    <meta name="description" content="Last Updated: Nov 29th 2026
+    <meta name="description" content="Last Updated: Dec 11th 2026
 A while ago, I wrote about my attempt and reasoning behind managing my own fleet of self-hosted GitHub Action Runners. I&rsquo;ve since learnt that there are quite a few hosted alternative runners that are both faster and cheaper than GitHub&rsquo;s default runners. This article is just a quick summary of what I&rsquo;ve found.
 
     
@@ -49,7 +49,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
     
     <link rel="icon" href="https://binhong.me/blog/img/profile.png" />
     
-    <meta name="generator" content="Hugo 0.170.1">
+    <meta name="generator" content="Hugo 0.172.0">
     
     </head>
   <body class="single">
@@ -124,7 +124,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           <p class="row subtitle">Cheaper hosted 3rd party solutions</p>
           <div class="row author">
             <p>BinHong Lee</p></div>
-          <div class="post_content"><p><em>Last Updated: Nov 29th 2026</em></p>
+          <div class="post_content"><p><em>Last Updated: Dec 11th 2026</em></p>
 <p>A while ago, I wrote about my attempt and reasoning behind <a href="/blog/2025-04-25-self-hosted-github-runners/">managing my own fleet of self-hosted GitHub Action Runners</a>. I&rsquo;ve since learnt that there are quite a few hosted alternative runners that are both faster and cheaper than GitHub&rsquo;s default runners. This article is just a quick summary of what I&rsquo;ve found.</p>
 <a class="anchor" href="#hosted-runners">
     <h2 id="hosted-runners">
@@ -132,7 +132,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
         <span class="tag">#</span>
     </h2>
 </a>
-<p>These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&rsquo;t have to do anything else except to create an account, setup billing, then change the <code>runs-on</code> label in your GitHub Action YAML file. It&rsquo;s easy to adopt but you&rsquo;re still essentially running on servers that are managed by the service providers. If you prefer to bring your own cloud services (AWS, Azure etc.), check out the <a href="#bring-your-own-cloud-byoc">BYOC section below</a>!</p>
+<p>These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&rsquo;t have to do anything else except to create an account, setup billing, then change the <code>runs-on</code> label in your GitHub Action YAML file. It&rsquo;s easy to adopt but you&rsquo;re still essentially running on servers that are managed by the service providers. If you prefer to bring your own cloud services (AWS, Azure etc.), check out the <a href="/blog/github-action-runner-alternatives/#bring-your-own-cloud-byoc">BYOC section below</a>!</p>
 <a class="anchor" href="#linux-runners-comparison">
     <h3 id="linux-runners-comparison">
         <span class="text">Linux Runners Comparison</span>
@@ -189,9 +189,9 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="http://depot.dev/">Depot</a></td>
-              <td>❌ None</td>
-              <td>$20 for 2,000 minutes, then $0.004/min</td>
-              <td>30% faster, 10x faster cache</td>
+              <td>7-day trial</td>
+              <td>$20 for 2,000 minutes, then $0.006/min</td>
+              <td>Up to 3x faster, 10x faster cache</td>
               <td>Docker-focused</td>
           </tr>
           <tr>
@@ -203,13 +203,13 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="https://namespace.so/">Namespace</a></td>
-              <td>❌ None</td>
+              <td>30-day trial</td>
               <td>$0.004/min</td>
               <td>2x-10x faster</td>
               <td>250GB storage, SSH access</td>
           </tr>
           <tr>
-              <td><a href="https://puzl.cloud/">puzl.cloud</a></td>
+              <td><a href="https://runjob.eu/">RunJob</a></td>
               <td>400 vCPU-minutes/month, 800 GB-minutes/month</td>
               <td>€0.00002/vCPU second + €0.000001/GB second</td>
               <td>2x faster</td>
@@ -217,7 +217,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="https://sengi.run/">Sengi</a></td>
-              <td>3,000 minutes/month, no card</td>
+              <td>3,000 credits/month, no card (3,000 Basic or 1,000 Premium minutes)</td>
               <td>$0.001/min (Basic)</td>
               <td>Basic: none claimed; Premium ($0.003/min) ~2x faster</td>
               <td>Premium tier on Ryzen 9 7950X3D, caches included</td>
@@ -238,9 +238,9 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="https://www.ubicloud.com/">Ubicloud</a></td>
-              <td>~1,250 minutes ($1 credit)</td>
-              <td>$0.0008/min</td>
-              <td>~30% faster</td>
+              <td>~1,250 minutes/month ($2.50 credit)</td>
+              <td>$0.002/min (Premium)</td>
+              <td>2x faster</td>
               <td>Open source, Hetzner hardware</td>
           </tr>
           <tr>
@@ -302,11 +302,11 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="http://depot.dev/">Depot</a></td>
-              <td>❌ None</td>
+              <td>7-day trial</td>
               <td>$20 for 100 minutes, then $0.08/min</td>
-              <td>30% faster, 10x faster cache</td>
+              <td>M2 / M4</td>
+              <td>Up to 3x faster, 10x faster cache</td>
               <td>Docker-focused</td>
-              <td></td>
           </tr>
           <tr>
               <td><a href="https://getmac.io/">GetMac</a></td>
@@ -326,9 +326,9 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="https://namespace.so/">Namespace</a></td>
-              <td>❌ None</td>
-              <td>$0.09</td>
-              <td>M4 Pro + M2 Pro</td>
+              <td>30-day trial</td>
+              <td>$0.09/min</td>
+              <td>M5 Max (some M4 Pro)</td>
               <td>Up to 3x faster</td>
               <td>SSH/VNC access</td>
           </tr>
@@ -391,9 +391,9 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="http://depot.dev/">Depot</a></td>
-              <td>❌ None</td>
+              <td>7-day trial</td>
               <td>$20 for 1,000 minutes, then $0.008/min</td>
-              <td>30% faster, 10x faster cache</td>
+              <td>Up to 3x faster, 10x faster cache</td>
               <td>Docker-focused</td>
               <td></td>
           </tr>
@@ -407,7 +407,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="https://namespace.so/">Namespace</a></td>
-              <td>❌ None</td>
+              <td>30-day trial</td>
               <td>$100 for 50,000 minutes, then $0.008/min</td>
               <td>2x-10x faster</td>
               <td>250GB storage, SSH/VNC access</td>
@@ -449,9 +449,9 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           <tr>
               <td><a href="https://actuated.com/">Actuated</a></td>
               <td>❌ None</td>
-              <td>$250/month</td>
+              <td>$150/month for the first server, $125/month per extra server</td>
               <td>Any bare-metal hosts and / or VM with nested virtualisation</td>
-              <td>Ubuntu</td>
+              <td>Linux (x86_64 and Arm), GPU</td>
           </tr>
           <tr>
               <td><a href="https://cirun.io/">Cirun</a></td>
@@ -469,10 +469,10 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
           </tr>
           <tr>
               <td><a href="https://runs-on.com/">RunsOn</a></td>
-              <td>15 days free trial</td>
+              <td>15 days free trial (free for open source, non-profit and personal non-commercial use)</td>
               <td>300€/year</td>
               <td>AWS</td>
-              <td>Ubuntu, Windows, macOS, Custom Images</td>
+              <td>Ubuntu, Windows, GPU, Custom Images</td>
           </tr>
           <tr>
               <td><a href="https://sprinters.sh/">Sprinters.sh</a></td>
@@ -705,20 +705,20 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
       { name: "Blacksmith", link: "https://www.blacksmith.sh/", freeMinutes: 3000, pricePerMinute: 0.004, speedMultiplier: 2.0 },
       { name: "BuildPulse", link: "https://buildpulse.io/products/runners", freeMinutes: 3000, pricePerMinute: 0.004, speedMultiplier: 2.0 },
       { name: "CRACI*", link: "https://craci.com/", freeMinutes: 0, pricePerMinute: 0.0046, speedMultiplier: 2.0 },
-      { name: "Depot", link: "http://depot.dev/", freeMinutes: 2000, fixedCost: 20, pricePerMinute: 0.004, speedMultiplier: 1.3 },
+      { name: "Depot", link: "http://depot.dev/", freeMinutes: 2000, fixedCost: 20, pricePerMinute: 0.006, speedMultiplier: 2.0 },
       { name: "GitHub", freeMinutes: 2000, pricePerMinute: 0.006, speedMultiplier: 1.0 },
       { name: "Namespace", link: "https://namespace.so/", freeMinutes: 0, pricePerMinute: 0.004, speedMultiplier: 1.8 },
-      { name: "puzl.cloud*", link: "https://puzl.cloud/", freeMinutes: 400, pricePerMinute: 0.0008, pricePerMinuteHigh: 0.0025, speedMultiplier: 1.0 },
+      { name: "RunJob*", link: "https://runjob.eu/", freeMinutes: 400, pricePerMinute: 0.0008, pricePerMinuteHigh: 0.0025, speedMultiplier: 1.0 },
       { name: "Sengi", link: "https://sengi.run/", freeMinutes: 3000, pricePerMinute: 0.001, speedMultiplier: 1.0 },
       { name: "Tenki*", link: "https://tenki.cloud/", freeMinutes: 0, pricePerMinute: 0.008, fixedCost: 0, speedMultiplier: 1.3 },
-      { name: "Ubicloud", link: "https://www.ubicloud.com/", freeMinutes: 1250, pricePerMinute: 0.0008, speedMultiplier: 1.3 },
+      { name: "Ubicloud", link: "https://www.ubicloud.com/", freeMinutes: 1250, pricePerMinute: 0.002, speedMultiplier: 2.0 },
       { name: "WarpBuild", link: "https://www.warpbuild.com/", freeMinutes: 0, pricePerMinute: 0.004, speedMultiplier: 2.0 },
     ],
     macos: [
       { name: "Avrea", link: "https://avrea.com/", freeMinutes: 150, pricePerMinute: 0.08, speedMultiplier: 2.0 },
       { name: "Bitrise", link: "https://bitrise.io/", freeMinutes: 500, fixedCost: 15, pricePerMinute: 0.03, speedMultiplier: 1.0 },
       { name: "Blacksmith", link: "https://www.blacksmith.sh/", freeMinutes: 98, pricePerMinute: 0.08, speedMultiplier: 2.0 },
-      { name: "Depot", link: "http://depot.dev/", freeMinutes: 100, fixedCost: 20, pricePerMinute: 0.08, speedMultiplier: 1.3 },
+      { name: "Depot", link: "http://depot.dev/", freeMinutes: 100, fixedCost: 20, pricePerMinute: 0.08, speedMultiplier: 2.0 },
       { name: "GetMac", link: "https://getmac.io/", freeMinutes: 100, pricePerMinute: 0.012, speedMultiplier: 3.0 },
       { name: "GitHub", freeMinutes: 200, pricePerMinute: 0.062, speedMultiplier: 1.0 },
       { name: "Namespace", link: "https://namespace.so/", freeMinutes: 0, pricePerMinute: 0.09, speedMultiplier: 2.0 },
@@ -728,7 +728,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
     windows: [
       { name: "Avrea", link: "https://avrea.com/", freeMinutes: 1500, pricePerMinute: 0.008, speedMultiplier: 2.0 },
       { name: "Blacksmith", link: "https://www.blacksmith.sh/", freeMinutes: 1500, pricePerMinute: 0.008, speedMultiplier: 2.0 },
-      { name: "Depot", link: "http://depot.dev/", freeMinutes: 1000, fixedCost: 20, pricePerMinute: 0.008, speedMultiplier: 1.3 },
+      { name: "Depot", link: "http://depot.dev/", freeMinutes: 1000, fixedCost: 20, pricePerMinute: 0.008, speedMultiplier: 2.0 },
       { name: "GitHub", freeMinutes: 1197, pricePerMinute: 0.01, speedMultiplier: 1.0 },
       { name: "Namespace", link: "https://namespace.so/", freeMinutes: 50000, fixedCost: 100, pricePerMinute: 0.008, speedMultiplier: 2.0 },
       { name: "WarpBuild*", link: "https://www.warpbuild.com/", freeMinutes: 0, pricePerMinute: 0.016, speedMultiplier: 3.0 },
@@ -737,7 +737,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
 
   const byocProviders = {
     linux: [
-      { name: "Actuated", link: "https://actuated.com/", pricePerMinute: 0, pricePerMonth: 250, pricePerJob: 0, privateRepositoryPricingMap: {} },
+      { name: "Actuated", link: "https://actuated.com/", pricePerMinute: 0, pricePerMonth: 150, pricePerJob: 0, privateRepositoryPricingMap: {} },
       { name: "Cirun", link: "https://cirun.io/", pricePerMinute: 0, pricePerMonth: 0, pricePerJob: 0, privateRepositoryPricingMap: { 3: 29, 10: 79 } },
       { name: "Codemany", link: "https://codemany.com/", pricePerMinute: 0, pricePerMonth: 20, pricePerJob: 0, privateRepositoryPricingMap: {} },
       { name: "RunsOn", link: "https://runs-on.com/", pricePerMinute: 0, pricePerMonth: 30, pricePerJob: 0, privateRepositoryPricingMap: {} },
@@ -747,7 +747,6 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
     macos: [
       { name: "Cirun", link: "https://cirun.io/", pricePerMinute: 0, pricePerMonth: 0, pricePerJob: 0, privateRepositoryPricingMap: { 3: 29, 10: 79 } },
       { name: "Codemany", link: "https://codemany.com/", pricePerMinute: 0, pricePerMonth: 20, pricePerJob: 0, privateRepositoryPricingMap: {} },
-      { name: "RunsOn", link: "https://runs-on.com/", pricePerMinute: 0, pricePerMonth: 30, pricePerJob: 0, privateRepositoryPricingMap: {} },
     ],
     windows: [
       { name: "Cirun", link: "https://cirun.io/", pricePerMinute: 0, pricePerMonth: 0, pricePerJob: 0, privateRepositoryPricingMap: { 3: 29, 10: 79 } },
@@ -890,7 +889,7 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
   calculateCosts();
 </script>
 <p><em>Note (Speed): loosely defined based on acclaimed performance but not verified in any way, shape, or form.</em></p>
-<p><em>Note (puzl.cloud): puzl.cloud has a rather complex calculation that heavily depends on how your job was ran rather than a fix per machine per minutes cost so I&rsquo;m using best guess estimate (of around $0.0008 - $0.0025). Check out <a href="https://runmyjob.io/#Pricing">their pricing page</a> for more details.</em></p>
+<p><em>Note (RunJob): RunJob (formerly listed here as puzl.cloud) has a rather complex calculation that heavily depends on how your job was ran rather than a fix per machine per minutes cost so I&rsquo;m using best guess estimate (of around $0.0008 - $0.0025). Check out <a href="https://runjob.eu/">their pricing page</a> for more details.</em></p>
 <p><em>Note (Tenki): Tenki prices by vCPU, so the calculator uses their 4vCPU, 8GB runner on Linux and their 6vCPU, 16GB runner on macOS to match the size of the other providers.</em></p>
 <p><em>Note (WarpBuild): WarpBuild&rsquo;s smallest Windows runner is 4vCPU, 16GB, so the calculator uses that on Windows.</em></p>
 <p><em>Note (CRACI): CRACI&rsquo;s 2vCPU runner only comes with 6GB RAM, and the calculator uses its USD price ($0.0046/min). The €10 one-time credit isn&rsquo;t counted as free minutes.</em></p>
@@ -910,6 +909,16 @@ These are essentially &ldquo;full service&rdquo; GitHub Action Runners. You don&
         <span class="tag">#</span>
     </h2>
 </a>
+<p>Dec 11th 2026</p>
+<ul>
+<li>Updated Depot (7-day trial, $0.006/min Linux overage, up to 3x faster)</li>
+<li>Updated Namespace (30-day trial, macOS now mostly M5 Max)</li>
+<li>Updated Ubicloud to Premium runners ($0.002/min, 2x faster, $2.50 monthly credit)</li>
+<li>Renamed puzl.cloud to RunJob</li>
+<li>Updated Actuated pricing ($150 first server, $125 each extra) and supported images</li>
+<li>Removed macOS from RunsOn (not supported)</li>
+<li>Updated Sengi free tier (3,000 monthly credits now cover Premium too, at 3x the rate)</li>
+</ul>
 <p>Nov 29th 2026</p>
 <ul>
 <li>Added BuildPulse to linux runner</li>

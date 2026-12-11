@@ -14,7 +14,7 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>binhong@binhong.me (BinHong Lee)</author>
       <guid>https://binhong.me/blog/github-action-runner-alternatives/</guid>
-      <description>&lt;p&gt;&lt;em&gt;Last Updated: Nov 29th 2026&lt;/em&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;em&gt;Last Updated: Dec 11th 2026&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;A while ago, I wrote about my attempt and reasoning behind &lt;a href=&#34;https://binhong.me/blog/2025-04-25-self-hosted-github-runners/&#34;&gt;managing my own fleet of self-hosted GitHub Action Runners&lt;/a&gt;. I&amp;rsquo;ve since learnt that there are quite a few hosted alternative runners that are both faster and cheaper than GitHub&amp;rsquo;s default runners. This article is just a quick summary of what I&amp;rsquo;ve found.&lt;/p&gt;
 &lt;a class=&#34;anchor&#34; href=&#34;#hosted-runners&#34;&gt;
     &lt;h2 id=&#34;hosted-runners&#34;&gt;
@@ -22,7 +22,7 @@
         &lt;span class=&#34;tag&#34;&gt;#&lt;/span&gt;
     &lt;/h2&gt;
 &lt;/a&gt;
-&lt;p&gt;These are essentially &amp;ldquo;full service&amp;rdquo; GitHub Action Runners. You don&amp;rsquo;t have to do anything else except to create an account, setup billing, then change the &lt;code&gt;runs-on&lt;/code&gt; label in your GitHub Action YAML file. It&amp;rsquo;s easy to adopt but you&amp;rsquo;re still essentially running on servers that are managed by the service providers. If you prefer to bring your own cloud services (AWS, Azure etc.), check out the &lt;a href=&#34;#bring-your-own-cloud-byoc&#34;&gt;BYOC section below&lt;/a&gt;!&lt;/p&gt;
+&lt;p&gt;These are essentially &amp;ldquo;full service&amp;rdquo; GitHub Action Runners. You don&amp;rsquo;t have to do anything else except to create an account, setup billing, then change the &lt;code&gt;runs-on&lt;/code&gt; label in your GitHub Action YAML file. It&amp;rsquo;s easy to adopt but you&amp;rsquo;re still essentially running on servers that are managed by the service providers. If you prefer to bring your own cloud services (AWS, Azure etc.), check out the &lt;a href=&#34;https://binhong.me/blog/github-action-runner-alternatives/#bring-your-own-cloud-byoc&#34;&gt;BYOC section below&lt;/a&gt;!&lt;/p&gt;
 &lt;a class=&#34;anchor&#34; href=&#34;#linux-runners-comparison&#34;&gt;
     &lt;h3 id=&#34;linux-runners-comparison&#34;&gt;
         &lt;span class=&#34;text&#34;&gt;Linux Runners Comparison&lt;/span&gt;
@@ -79,9 +79,9 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;http://depot.dev/&#34;&gt;Depot&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;❌ None&lt;/td&gt;
-              &lt;td&gt;$20 for 2,000 minutes, then $0.004/min&lt;/td&gt;
-              &lt;td&gt;30% faster, 10x faster cache&lt;/td&gt;
+              &lt;td&gt;7-day trial&lt;/td&gt;
+              &lt;td&gt;$20 for 2,000 minutes, then $0.006/min&lt;/td&gt;
+              &lt;td&gt;Up to 3x faster, 10x faster cache&lt;/td&gt;
               &lt;td&gt;Docker-focused&lt;/td&gt;
           &lt;/tr&gt;
           &lt;tr&gt;
@@ -93,13 +93,13 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://namespace.so/&#34;&gt;Namespace&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;❌ None&lt;/td&gt;
+              &lt;td&gt;30-day trial&lt;/td&gt;
               &lt;td&gt;$0.004/min&lt;/td&gt;
               &lt;td&gt;2x-10x faster&lt;/td&gt;
               &lt;td&gt;250GB storage, SSH access&lt;/td&gt;
           &lt;/tr&gt;
           &lt;tr&gt;
-              &lt;td&gt;&lt;a href=&#34;https://puzl.cloud/&#34;&gt;puzl.cloud&lt;/a&gt;&lt;/td&gt;
+              &lt;td&gt;&lt;a href=&#34;https://runjob.eu/&#34;&gt;RunJob&lt;/a&gt;&lt;/td&gt;
               &lt;td&gt;400 vCPU-minutes/month, 800 GB-minutes/month&lt;/td&gt;
               &lt;td&gt;€0.00002/vCPU second + €0.000001/GB second&lt;/td&gt;
               &lt;td&gt;2x faster&lt;/td&gt;
@@ -107,7 +107,7 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://sengi.run/&#34;&gt;Sengi&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;3,000 minutes/month, no card&lt;/td&gt;
+              &lt;td&gt;3,000 credits/month, no card (3,000 Basic or 1,000 Premium minutes)&lt;/td&gt;
               &lt;td&gt;$0.001/min (Basic)&lt;/td&gt;
               &lt;td&gt;Basic: none claimed; Premium ($0.003/min) ~2x faster&lt;/td&gt;
               &lt;td&gt;Premium tier on Ryzen 9 7950X3D, caches included&lt;/td&gt;
@@ -128,9 +128,9 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://www.ubicloud.com/&#34;&gt;Ubicloud&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;~1,250 minutes ($1 credit)&lt;/td&gt;
-              &lt;td&gt;$0.0008/min&lt;/td&gt;
-              &lt;td&gt;~30% faster&lt;/td&gt;
+              &lt;td&gt;~1,250 minutes/month ($2.50 credit)&lt;/td&gt;
+              &lt;td&gt;$0.002/min (Premium)&lt;/td&gt;
+              &lt;td&gt;2x faster&lt;/td&gt;
               &lt;td&gt;Open source, Hetzner hardware&lt;/td&gt;
           &lt;/tr&gt;
           &lt;tr&gt;
@@ -192,11 +192,11 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;http://depot.dev/&#34;&gt;Depot&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;❌ None&lt;/td&gt;
+              &lt;td&gt;7-day trial&lt;/td&gt;
               &lt;td&gt;$20 for 100 minutes, then $0.08/min&lt;/td&gt;
-              &lt;td&gt;30% faster, 10x faster cache&lt;/td&gt;
+              &lt;td&gt;M2 / M4&lt;/td&gt;
+              &lt;td&gt;Up to 3x faster, 10x faster cache&lt;/td&gt;
               &lt;td&gt;Docker-focused&lt;/td&gt;
-              &lt;td&gt;&lt;/td&gt;
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://getmac.io/&#34;&gt;GetMac&lt;/a&gt;&lt;/td&gt;
@@ -216,9 +216,9 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://namespace.so/&#34;&gt;Namespace&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;❌ None&lt;/td&gt;
-              &lt;td&gt;$0.09&lt;/td&gt;
-              &lt;td&gt;M4 Pro + M2 Pro&lt;/td&gt;
+              &lt;td&gt;30-day trial&lt;/td&gt;
+              &lt;td&gt;$0.09/min&lt;/td&gt;
+              &lt;td&gt;M5 Max (some M4 Pro)&lt;/td&gt;
               &lt;td&gt;Up to 3x faster&lt;/td&gt;
               &lt;td&gt;SSH/VNC access&lt;/td&gt;
           &lt;/tr&gt;
@@ -281,9 +281,9 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;http://depot.dev/&#34;&gt;Depot&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;❌ None&lt;/td&gt;
+              &lt;td&gt;7-day trial&lt;/td&gt;
               &lt;td&gt;$20 for 1,000 minutes, then $0.008/min&lt;/td&gt;
-              &lt;td&gt;30% faster, 10x faster cache&lt;/td&gt;
+              &lt;td&gt;Up to 3x faster, 10x faster cache&lt;/td&gt;
               &lt;td&gt;Docker-focused&lt;/td&gt;
               &lt;td&gt;&lt;/td&gt;
           &lt;/tr&gt;
@@ -297,7 +297,7 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://namespace.so/&#34;&gt;Namespace&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;❌ None&lt;/td&gt;
+              &lt;td&gt;30-day trial&lt;/td&gt;
               &lt;td&gt;$100 for 50,000 minutes, then $0.008/min&lt;/td&gt;
               &lt;td&gt;2x-10x faster&lt;/td&gt;
               &lt;td&gt;250GB storage, SSH/VNC access&lt;/td&gt;
@@ -339,9 +339,9 @@
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://actuated.com/&#34;&gt;Actuated&lt;/a&gt;&lt;/td&gt;
               &lt;td&gt;❌ None&lt;/td&gt;
-              &lt;td&gt;$250/month&lt;/td&gt;
+              &lt;td&gt;$150/month for the first server, $125/month per extra server&lt;/td&gt;
               &lt;td&gt;Any bare-metal hosts and / or VM with nested virtualisation&lt;/td&gt;
-              &lt;td&gt;Ubuntu&lt;/td&gt;
+              &lt;td&gt;Linux (x86_64 and Arm), GPU&lt;/td&gt;
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://cirun.io/&#34;&gt;Cirun&lt;/a&gt;&lt;/td&gt;
@@ -359,10 +359,10 @@
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://runs-on.com/&#34;&gt;RunsOn&lt;/a&gt;&lt;/td&gt;
-              &lt;td&gt;15 days free trial&lt;/td&gt;
+              &lt;td&gt;15 days free trial (free for open source, non-profit and personal non-commercial use)&lt;/td&gt;
               &lt;td&gt;300€/year&lt;/td&gt;
               &lt;td&gt;AWS&lt;/td&gt;
-              &lt;td&gt;Ubuntu, Windows, macOS, Custom Images&lt;/td&gt;
+              &lt;td&gt;Ubuntu, Windows, GPU, Custom Images&lt;/td&gt;
           &lt;/tr&gt;
           &lt;tr&gt;
               &lt;td&gt;&lt;a href=&#34;https://sprinters.sh/&#34;&gt;Sprinters.sh&lt;/a&gt;&lt;/td&gt;
@@ -595,20 +595,20 @@
       { name: &#34;Blacksmith&#34;, link: &#34;https://www.blacksmith.sh/&#34;, freeMinutes: 3000, pricePerMinute: 0.004, speedMultiplier: 2.0 },
       { name: &#34;BuildPulse&#34;, link: &#34;https://buildpulse.io/products/runners&#34;, freeMinutes: 3000, pricePerMinute: 0.004, speedMultiplier: 2.0 },
       { name: &#34;CRACI*&#34;, link: &#34;https://craci.com/&#34;, freeMinutes: 0, pricePerMinute: 0.0046, speedMultiplier: 2.0 },
-      { name: &#34;Depot&#34;, link: &#34;http://depot.dev/&#34;, freeMinutes: 2000, fixedCost: 20, pricePerMinute: 0.004, speedMultiplier: 1.3 },
+      { name: &#34;Depot&#34;, link: &#34;http://depot.dev/&#34;, freeMinutes: 2000, fixedCost: 20, pricePerMinute: 0.006, speedMultiplier: 2.0 },
       { name: &#34;GitHub&#34;, freeMinutes: 2000, pricePerMinute: 0.006, speedMultiplier: 1.0 },
       { name: &#34;Namespace&#34;, link: &#34;https://namespace.so/&#34;, freeMinutes: 0, pricePerMinute: 0.004, speedMultiplier: 1.8 },
-      { name: &#34;puzl.cloud*&#34;, link: &#34;https://puzl.cloud/&#34;, freeMinutes: 400, pricePerMinute: 0.0008, pricePerMinuteHigh: 0.0025, speedMultiplier: 1.0 },
+      { name: &#34;RunJob*&#34;, link: &#34;https://runjob.eu/&#34;, freeMinutes: 400, pricePerMinute: 0.0008, pricePerMinuteHigh: 0.0025, speedMultiplier: 1.0 },
       { name: &#34;Sengi&#34;, link: &#34;https://sengi.run/&#34;, freeMinutes: 3000, pricePerMinute: 0.001, speedMultiplier: 1.0 },
       { name: &#34;Tenki*&#34;, link: &#34;https://tenki.cloud/&#34;, freeMinutes: 0, pricePerMinute: 0.008, fixedCost: 0, speedMultiplier: 1.3 },
-      { name: &#34;Ubicloud&#34;, link: &#34;https://www.ubicloud.com/&#34;, freeMinutes: 1250, pricePerMinute: 0.0008, speedMultiplier: 1.3 },
+      { name: &#34;Ubicloud&#34;, link: &#34;https://www.ubicloud.com/&#34;, freeMinutes: 1250, pricePerMinute: 0.002, speedMultiplier: 2.0 },
       { name: &#34;WarpBuild&#34;, link: &#34;https://www.warpbuild.com/&#34;, freeMinutes: 0, pricePerMinute: 0.004, speedMultiplier: 2.0 },
     ],
     macos: [
       { name: &#34;Avrea&#34;, link: &#34;https://avrea.com/&#34;, freeMinutes: 150, pricePerMinute: 0.08, speedMultiplier: 2.0 },
       { name: &#34;Bitrise&#34;, link: &#34;https://bitrise.io/&#34;, freeMinutes: 500, fixedCost: 15, pricePerMinute: 0.03, speedMultiplier: 1.0 },
       { name: &#34;Blacksmith&#34;, link: &#34;https://www.blacksmith.sh/&#34;, freeMinutes: 98, pricePerMinute: 0.08, speedMultiplier: 2.0 },
-      { name: &#34;Depot&#34;, link: &#34;http://depot.dev/&#34;, freeMinutes: 100, fixedCost: 20, pricePerMinute: 0.08, speedMultiplier: 1.3 },
+      { name: &#34;Depot&#34;, link: &#34;http://depot.dev/&#34;, freeMinutes: 100, fixedCost: 20, pricePerMinute: 0.08, speedMultiplier: 2.0 },
       { name: &#34;GetMac&#34;, link: &#34;https://getmac.io/&#34;, freeMinutes: 100, pricePerMinute: 0.012, speedMultiplier: 3.0 },
       { name: &#34;GitHub&#34;, freeMinutes: 200, pricePerMinute: 0.062, speedMultiplier: 1.0 },
       { name: &#34;Namespace&#34;, link: &#34;https://namespace.so/&#34;, freeMinutes: 0, pricePerMinute: 0.09, speedMultiplier: 2.0 },
@@ -618,7 +618,7 @@
     windows: [
       { name: &#34;Avrea&#34;, link: &#34;https://avrea.com/&#34;, freeMinutes: 1500, pricePerMinute: 0.008, speedMultiplier: 2.0 },
       { name: &#34;Blacksmith&#34;, link: &#34;https://www.blacksmith.sh/&#34;, freeMinutes: 1500, pricePerMinute: 0.008, speedMultiplier: 2.0 },
-      { name: &#34;Depot&#34;, link: &#34;http://depot.dev/&#34;, freeMinutes: 1000, fixedCost: 20, pricePerMinute: 0.008, speedMultiplier: 1.3 },
+      { name: &#34;Depot&#34;, link: &#34;http://depot.dev/&#34;, freeMinutes: 1000, fixedCost: 20, pricePerMinute: 0.008, speedMultiplier: 2.0 },
       { name: &#34;GitHub&#34;, freeMinutes: 1197, pricePerMinute: 0.01, speedMultiplier: 1.0 },
       { name: &#34;Namespace&#34;, link: &#34;https://namespace.so/&#34;, freeMinutes: 50000, fixedCost: 100, pricePerMinute: 0.008, speedMultiplier: 2.0 },
       { name: &#34;WarpBuild*&#34;, link: &#34;https://www.warpbuild.com/&#34;, freeMinutes: 0, pricePerMinute: 0.016, speedMultiplier: 3.0 },
@@ -627,7 +627,7 @@
 
   const byocProviders = {
     linux: [
-      { name: &#34;Actuated&#34;, link: &#34;https://actuated.com/&#34;, pricePerMinute: 0, pricePerMonth: 250, pricePerJob: 0, privateRepositoryPricingMap: {} },
+      { name: &#34;Actuated&#34;, link: &#34;https://actuated.com/&#34;, pricePerMinute: 0, pricePerMonth: 150, pricePerJob: 0, privateRepositoryPricingMap: {} },
       { name: &#34;Cirun&#34;, link: &#34;https://cirun.io/&#34;, pricePerMinute: 0, pricePerMonth: 0, pricePerJob: 0, privateRepositoryPricingMap: { 3: 29, 10: 79 } },
       { name: &#34;Codemany&#34;, link: &#34;https://codemany.com/&#34;, pricePerMinute: 0, pricePerMonth: 20, pricePerJob: 0, privateRepositoryPricingMap: {} },
       { name: &#34;RunsOn&#34;, link: &#34;https://runs-on.com/&#34;, pricePerMinute: 0, pricePerMonth: 30, pricePerJob: 0, privateRepositoryPricingMap: {} },
@@ -637,7 +637,6 @@
     macos: [
       { name: &#34;Cirun&#34;, link: &#34;https://cirun.io/&#34;, pricePerMinute: 0, pricePerMonth: 0, pricePerJob: 0, privateRepositoryPricingMap: { 3: 29, 10: 79 } },
       { name: &#34;Codemany&#34;, link: &#34;https://codemany.com/&#34;, pricePerMinute: 0, pricePerMonth: 20, pricePerJob: 0, privateRepositoryPricingMap: {} },
-      { name: &#34;RunsOn&#34;, link: &#34;https://runs-on.com/&#34;, pricePerMinute: 0, pricePerMonth: 30, pricePerJob: 0, privateRepositoryPricingMap: {} },
     ],
     windows: [
       { name: &#34;Cirun&#34;, link: &#34;https://cirun.io/&#34;, pricePerMinute: 0, pricePerMonth: 0, pricePerJob: 0, privateRepositoryPricingMap: { 3: 29, 10: 79 } },
@@ -780,7 +779,7 @@
   calculateCosts();
 &lt;/script&gt;
 &lt;p&gt;&lt;em&gt;Note (Speed): loosely defined based on acclaimed performance but not verified in any way, shape, or form.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Note (puzl.cloud): puzl.cloud has a rather complex calculation that heavily depends on how your job was ran rather than a fix per machine per minutes cost so I&amp;rsquo;m using best guess estimate (of around $0.0008 - $0.0025). Check out &lt;a href=&#34;https://runmyjob.io/#Pricing&#34;&gt;their pricing page&lt;/a&gt; for more details.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note (RunJob): RunJob (formerly listed here as puzl.cloud) has a rather complex calculation that heavily depends on how your job was ran rather than a fix per machine per minutes cost so I&amp;rsquo;m using best guess estimate (of around $0.0008 - $0.0025). Check out &lt;a href=&#34;https://runjob.eu/&#34;&gt;their pricing page&lt;/a&gt; for more details.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Note (Tenki): Tenki prices by vCPU, so the calculator uses their 4vCPU, 8GB runner on Linux and their 6vCPU, 16GB runner on macOS to match the size of the other providers.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Note (WarpBuild): WarpBuild&amp;rsquo;s smallest Windows runner is 4vCPU, 16GB, so the calculator uses that on Windows.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Note (CRACI): CRACI&amp;rsquo;s 2vCPU runner only comes with 6GB RAM, and the calculator uses its USD price ($0.0046/min). The €10 one-time credit isn&amp;rsquo;t counted as free minutes.&lt;/em&gt;&lt;/p&gt;
@@ -800,6 +799,16 @@
         &lt;span class=&#34;tag&#34;&gt;#&lt;/span&gt;
     &lt;/h2&gt;
 &lt;/a&gt;
+&lt;p&gt;Dec 11th 2026&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated Depot (7-day trial, $0.006/min Linux overage, up to 3x faster)&lt;/li&gt;
+&lt;li&gt;Updated Namespace (30-day trial, macOS now mostly M5 Max)&lt;/li&gt;
+&lt;li&gt;Updated Ubicloud to Premium runners ($0.002/min, 2x faster, $2.50 monthly credit)&lt;/li&gt;
+&lt;li&gt;Renamed puzl.cloud to RunJob&lt;/li&gt;
+&lt;li&gt;Updated Actuated pricing ($150 first server, $125 each extra) and supported images&lt;/li&gt;
+&lt;li&gt;Removed macOS from RunsOn (not supported)&lt;/li&gt;
+&lt;li&gt;Updated Sengi free tier (3,000 monthly credits now cover Premium too, at 3x the rate)&lt;/li&gt;
+&lt;/ul&gt;
 &lt;p&gt;Nov 29th 2026&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Added BuildPulse to linux runner&lt;/li&gt;
