@@ -23,6 +23,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | [Bitrise](https://bitrise.io/) | 14-day trial | $15/month for 2,400 minutes, then $0.00625/min via higher tiers | None claimed | Mobile CI focused |
 | [Blacksmith](https://www.blacksmith.sh/) | 3,000 minutes/month | $0.004/min | 2x faster builds, 4x faster cache | Unlimited concurrency, gaming CPUs |
 | [BuildPulse](https://buildpulse.io/products/runners) | 3,000 minutes/month, no card | $0.004/min | 2x faster | Also runs CircleCI and Semaphore jobs, 250GB cache and shared egress IPs included |
+| [Checklane](https://checklane.sh/) | [See pricing](https://checklane.sh/pricing) | $0.002/min, billed by the second | [runnersbench](https://runnersbench.com/) | Fast, affordable CI for teams shipping with agents |
 | [CRACI](https://craci.com/) | €10 one-time credit, no card | €0.004/min (~$0.0046)\*\* | 2x faster | Per-job VM, build-time SBOMs, egress policy, EU data, ARM64 at same price |
 | [Depot](http://depot.dev/) | 7-day trial | $20 for 2,000 minutes, then $0.006/min | Up to 3x faster, 10x faster cache | Docker-focused |
 | GitHub | 2,000 minutes/month | $0.006/min | Baseline | Official support |
