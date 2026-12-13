@@ -20,6 +20,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | Provider | Free Tier | Paid Pricing (2vCPU, 8GB) | Performance | Special Features |
 |----------|-----------|----------------------|-------------|------------------|
 | [Avrea](https://avrea.com/) | 3,000 minutes/month ($12 credit) | $0.004/min | 2x faster builds, 10x with cache hits | Bare-metal AMD EPYC, SSH access |
+| [bead](https://docs.bead.run/use-cases/ci-cd) | ❌ None for CI | $0.003/min (2 vCPU, 4 GiB) or $0.006/min (4 vCPU, 8 GiB) | None claimed | Fresh Linux microVM per job, billed per second from prepaid credit |
 | [Bitrise](https://bitrise.io/) | 14-day trial | $15/month for 2,400 minutes, then $0.00625/min via higher tiers | None claimed | Mobile CI focused |
 | [Blacksmith](https://www.blacksmith.sh/) | 3,000 minutes/month | $0.004/min | 2x faster builds, 4x faster cache | Unlimited concurrency, gaming CPUs |
 | [BuildPulse](https://buildpulse.io/products/runners) | 3,000 minutes/month, no card | $0.004/min | 2x faster | Also runs CircleCI and Semaphore jobs, 250GB cache and shared egress IPs included |
