@@ -29,7 +29,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | [Namespace](https://namespace.so/) | 30-day trial | $0.004/min | 2x-10x faster | 250GB storage, SSH access |
 | [RunJob](https://runjob.eu/) | 400 vCPU-minutes/month, 800 GB-minutes/month | €0.00002/vCPU second + €0.000001/GB second | 2x faster | Fine grained per vCPU per GB RAM usage billing |
 | [Sengi](https://sengi.run/) | 3,000 credits/month, no card (3,000 Basic or 1,000 Premium minutes) | $0.001/min (Basic) | Basic: none claimed; Premium ($0.003/min) ~2x faster | Premium tier on Ryzen 9 7950X3D, caches included |
-| [Skipbox](https://skipbox.dev/) | One-time trial: 7 days or 3,000 minutes, no card | $39/month flat (4vCPU, 16GB), unlimited minutes | Docker layers and package caches kept between jobs | Dedicated VM per account, fork PRs on a fresh VM |
+| [Skipbox](https://skipbox.dev/) | 7-day trial, card required, no minute cap | $39/month flat (4vCPU, 16GB), unlimited minutes | Docker layers and package caches kept between jobs | Dedicated VM per account, fork PRs on a fresh VM |
 | [Tenki](https://tenki.cloud/) | $100 one-time credit | $0.008/min\* | 30% faster | Bundled AI Code Reviewer service |
 | [Ubicloud](https://www.ubicloud.com/) | ~1,250 minutes/month ($2.50 credit) | $0.002/min (Premium) | 2x faster | Open source, Hetzner hardware |
 | [WarpBuild](https://www.warpbuild.com/) | ❌ None | $0.004/min | 2x faster | Unlimited concurrency |
