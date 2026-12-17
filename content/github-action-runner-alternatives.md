@@ -24,7 +24,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | [Blacksmith](https://www.blacksmith.sh/) | 3,000 minutes/month | $0.004/min | 2x faster builds, 4x faster cache | Unlimited concurrency, gaming CPUs |
 | [BuildPulse](https://buildpulse.io/products/runners) | 3,000 minutes/month, no card | $0.004/min | 2x faster | Also runs CircleCI and Semaphore jobs, 250GB cache and shared egress IPs included |
 | [CRACI](https://craci.com/) | €10 one-time credit, no card | €0.004/min (~$0.0046)\*\* | 2x faster | Per-job VM, build-time SBOMs, egress policy, EU data, ARM64 at same price |
-| [Depot](http://depot.dev/) | 7-day trial | $20 for 2,000 minutes, then $0.006/min | Up to 3x faster, 10x faster cache | Docker-focused |
+| [Depot](http://depot.dev/) | 7-day trial | $20 for 2,000 minutes, then $0.006/min | Up to 3x faster, 10x faster cache | No concurrency or cache size limits, usage tracked per second |
 | GitHub | 2,000 minutes/month | $0.006/min | Baseline | Official support |
 | [Namespace](https://namespace.so/) | 30-day trial | $0.004/min | 2x-10x faster | 250GB storage, SSH access |
 | [RunJob](https://runjob.eu/) | 400 vCPU-minutes/month, 800 GB-minutes/month | €0.00002/vCPU second + €0.000001/GB second | 2x faster | Fine grained per vCPU per GB RAM usage billing |
@@ -45,7 +45,7 @@ _\*\* CRACI's 2vCPU runner comes with 6GB RAM (3GB per vCPU), so there's no 2vCP
 | [Avrea](https://avrea.com/) | 150 minutes/month ($12 credit) | $0.08/min | M5 Max | 2x faster builds, 10x with cache hits | SSH access, Xcode build caching |
 | [Bitrise](https://bitrise.io/) | 14-day trial | $15/month for 500 minutes, then $0.03/min via higher tiers | M4 (5 vCPU, 14GB) | None claimed | Mobile CI focused |
 | [Blacksmith](https://www.blacksmith.sh/) | ~98 minutes/month | $0.08/min | M4 Macs | 2x faster builds, 4x faster cache | Unlimited concurrency |
-| [Depot](http://depot.dev/) | 7-day trial | $20 for 100 minutes, then $0.08/min | M2 / M4 | Up to 3x faster, 10x faster cache | Docker-focused |
+| [Depot](http://depot.dev/) | 7-day trial | $20 for 100 minutes, then $0.08/min | M2 / M4 | Up to 3x faster, 10x faster cache | No concurrency or cache size limits, usage tracked per second |
 | [GetMac](https://getmac.io/) | 100 minutes/month | ~$0.012/min | M4 Macs | 3x faster builds | SSH/VNC access, 100% renewable energy |
 | GitHub | 200 minutes/month | $0.062/min | Intel Mac + M2 Pro XL ($0.102/min) | Baseline | Official support |
 | [Namespace](https://namespace.so/) | 30-day trial | $0.09/min | M5 Max (some M4 Pro) | Up to 3x faster | SSH/VNC access |
@@ -60,7 +60,7 @@ _\* Tenki prices macOS per vCPU, so this is their 6vCPU, 16GB runner, the closes
 |----------|-----------|--------------|----------|-------------|------------------|
 | [Avrea](https://avrea.com/) | 1,500 minutes/month ($12 credit) | $0.008/min | 2x faster builds, 10x with cache hits | Bare-metal AMD EPYC, SSH access |
 | [Blacksmith](https://www.blacksmith.sh/) | 1,500 minutes/month | $0.008/min | 2x faster builds, 4x faster cache | Unlimited concurrency |
-| [Depot](http://depot.dev/) | 7-day trial | $20 for 1,000 minutes, then $0.008/min | Up to 3x faster, 10x faster cache | Docker-focused |
+| [Depot](http://depot.dev/) | 7-day trial | $20 for 1,000 minutes, then $0.008/min | Up to 3x faster, 10x faster cache | No concurrency or cache size limits, usage tracked per second |
 | GitHub | ~1197 minutes/month | $0.01/min | Baseline | Official support |
 | [Namespace](https://namespace.so/) | 30-day trial | $100 for 50,000 minutes, then $0.008/min | 2x-10x faster | 250GB storage, SSH/VNC access |
 | [WarpBuild](https://www.warpbuild.com/) | ❌ None | $0.016/min\* | 3x faster | Unlimited concurrency |
