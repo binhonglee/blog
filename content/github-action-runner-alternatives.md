@@ -7,7 +7,7 @@ aliases:
   - /gh_action_runner_alt/
 ---
 
-_Last Updated: Dec 11th 2026_
+_Last Updated: Dec 23rd 2026_
 
 A while ago, I wrote about my attempt and reasoning behind [managing my own fleet of self-hosted GitHub Action Runners](/blog/2025-04-25-self-hosted-github-runners/). I've since learnt that there are quite a few hosted alternative runners that are both faster and cheaper than GitHub's default runners. This article is just a quick summary of what I've found.
 
@@ -78,6 +78,7 @@ Unlike the full service hosted runners, BYOC is designed for users who are alrea
 | [Codemany](https://codemany.com/) | 14 days free trial | $20/month for 2 machines, +$10/month per extra machine | Your own Apple silicon Macs and Linux machines (systemd) | macOS, Linux (optional VM per job) |
 | [RunsOn](https://runs-on.com/) | 15 days free trial (free for open source, non-profit and personal non-commercial use) | 300€/year | AWS | Ubuntu, Windows, GPU, Custom Images |
 | [Sprinters.sh](https://sprinters.sh/) | Free for public repositories | $0.01/job | AWS | Ubuntu |
+| [SuperCI](https://superci.dev/) | Free (open source, MIT) | Free, you pay your cloud's prices | AWS, Cloudflare, Modal and / or your own Mac, Linux and Windows computers | Ubuntu, Windows, macOS (on your own Mac), GPU, Custom Images |
 | [WarpBuild](https://www.warpbuild.com/) | ❌ None | $0.002/min | AWS, GCP, Azure | Linux, Windows |
 
 ## Widget
@@ -107,6 +108,9 @@ Obviously this is a rather simplistic view of the cost comparison (as well as th
 _Note: This was initially released on **Sept 2nd 2025** but has since gained a lot more traffic than I've expected so I decided to try my best in keeping this article upated. (This changelog section details dates whenever I make an edit. Or you could just lookup the commit history of this on GitHub through the "Source" linked at the bottom.)_
 
 ## Changelog
+
+Dec 23rd 2026
+- Added SuperCI to BYOC
 
 Dec 11th 2026
 - Updated Depot (7-day trial, $0.006/min Linux overage, up to 3x faster)
