@@ -7,7 +7,7 @@ aliases:
   - /gh_action_runner_alt/
 ---
 
-_Last Updated: Dec 11th 2026_
+_Last Updated: Dec 27th 2026_
 
 A while ago, I wrote about my attempt and reasoning behind [managing my own fleet of self-hosted GitHub Action Runners](/blog/2025-04-25-self-hosted-github-runners/). I've since learnt that there are quite a few hosted alternative runners that are both faster and cheaper than GitHub's default runners. This article is just a quick summary of what I've found.
 
@@ -31,6 +31,7 @@ These are essentially "full service" GitHub Action Runners. You don't have to do
 | [Sengi](https://sengi.run/) | 3,000 credits/month, no card (3,000 Basic or 1,000 Premium minutes) | $0.001/min (Basic) | Basic: none claimed; Premium ($0.003/min) ~2x faster | Premium tier on Ryzen 9 7950X3D, caches included |
 | [Skipbox](https://skipbox.dev/) | One-time trial: 7 days or 3,000 minutes, no card | $39/month flat (4vCPU, 16GB), unlimited minutes | Docker layers and package caches kept between jobs | Dedicated VM per account, fork PRs on a fresh VM |
 | [Tenki](https://tenki.cloud/) | $100 one-time credit | $0.008/min\* | 30% faster | Bundled AI Code Reviewer service |
+| [Tuist](https://tuist.dev/runners) | 2,500 minutes/month | $0.0024/min | About 2x faster ([RunnersBench](https://runnersbench.com), 4vCPU) | Build cache shared with laptops and coding agents, SSH access, KVM |
 | [Ubicloud](https://www.ubicloud.com/) | ~1,250 minutes/month ($2.50 credit) | $0.002/min (Premium) | 2x faster | Open source, Hetzner hardware |
 | [WarpBuild](https://www.warpbuild.com/) | ❌ None | $0.004/min | 2x faster | Unlimited concurrency |
 
@@ -50,6 +51,7 @@ _\*\* CRACI's 2vCPU runner comes with 6GB RAM (3GB per vCPU), so there's no 2vCP
 | GitHub | 200 minutes/month | $0.062/min | Intel Mac + M2 Pro XL ($0.102/min) | Baseline | Official support |
 | [Namespace](https://namespace.so/) | 30-day trial | $0.09/min | M5 Max (some M4 Pro) | Up to 3x faster | SSH/VNC access |
 | [Tenki](https://tenki.cloud/) | $100 one-time credit | $0.12/min\* | M4 Pro | 30% faster | Bundled AI Code Reviewer service |
+| [Tuist](https://tuist.dev/runners) | 100 minutes/month | $0.05/min | M5 Pro (9 vCPU, 24GB) | About 4x faster ([RunnersBench](https://runnersbench.com)) | Xcode build cache shared with laptops and coding agents, SSH/VNC access |
 | [WarpBuild](https://www.warpbuild.com/) | ❌ None | $0.08/min | M4 Pro | 25% faster | Unlimited concurrency |
 
 _\* Tenki prices macOS per vCPU, so this is their 6vCPU, 16GB runner, the closest match to what the others here offer at their listed price._
@@ -107,6 +109,9 @@ Obviously this is a rather simplistic view of the cost comparison (as well as th
 _Note: This was initially released on **Sept 2nd 2025** but has since gained a lot more traffic than I've expected so I decided to try my best in keeping this article upated. (This changelog section details dates whenever I make an edit. Or you could just lookup the commit history of this on GitHub through the "Source" linked at the bottom.)_
 
 ## Changelog
+
+Dec 27th 2026
+- Added Tuist to linux and macos runner
 
 Dec 11th 2026
 - Updated Depot (7-day trial, $0.006/min Linux overage, up to 3x faster)
