@@ -60,7 +60,7 @@ _\* Tenki prices macOS per vCPU, so this is their 6vCPU, 16GB runner, the closes
 |----------|-----------|--------------|----------|-------------|------------------|
 | [Avrea](https://avrea.com/) | 1,500 minutes/month ($12 credit) | $0.008/min | 2x faster builds, 10x with cache hits | Bare-metal AMD EPYC, SSH access |
 | [Blacksmith](https://www.blacksmith.sh/) | 1,500 minutes/month | $0.008/min | 2x faster builds, 4x faster cache | Unlimited concurrency |
-| [BuildPulse](https://buildpulse.io/products/runners) | 1,500 minutes/month, no card | $0.008/min | None claimed | Windows Server 2025, 2 to 32 vCPU |
+| [BuildPulse](https://buildpulse.io/products/runners) | 1,500 minutes/month, no card | $0.008/min | 2x faster builds | Windows Server 2025, 2 to 32 vCPU |
 | [Depot](http://depot.dev/) | 7-day trial | $20 for 1,000 minutes, then $0.008/min | Up to 3x faster, 10x faster cache | Docker-focused |
 | GitHub | ~1197 minutes/month | $0.01/min | Baseline | Official support |
 | [Namespace](https://namespace.so/) | 30-day trial | $100 for 50,000 minutes, then $0.008/min | 2x-10x faster | 250GB storage, SSH/VNC access |
