@@ -7,7 +7,7 @@ aliases:
   - /gh_action_runner_alt/
 ---
 
-_Last Updated: Dec 11th 2026_
+_Last Updated: Dec 30th 2026_
 
 A while ago, I wrote about my attempt and reasoning behind [managing my own fleet of self-hosted GitHub Action Runners](/blog/2025-04-25-self-hosted-github-runners/). I've since learnt that there are quite a few hosted alternative runners that are both faster and cheaper than GitHub's default runners. This article is just a quick summary of what I've found.
 
@@ -60,6 +60,7 @@ _\* Tenki prices macOS per vCPU, so this is their 6vCPU, 16GB runner, the closes
 |----------|-----------|--------------|----------|-------------|------------------|
 | [Avrea](https://avrea.com/) | 1,500 minutes/month ($12 credit) | $0.008/min | 2x faster builds, 10x with cache hits | Bare-metal AMD EPYC, SSH access |
 | [Blacksmith](https://www.blacksmith.sh/) | 1,500 minutes/month | $0.008/min | 2x faster builds, 4x faster cache | Unlimited concurrency |
+| [BuildPulse](https://buildpulse.io/products/runners) | 1,500 minutes/month, no card | $0.008/min | None claimed | Windows Server 2025, 2 to 32 vCPU |
 | [Depot](http://depot.dev/) | 7-day trial | $20 for 1,000 minutes, then $0.008/min | Up to 3x faster, 10x faster cache | Docker-focused |
 | GitHub | ~1197 minutes/month | $0.01/min | Baseline | Official support |
 | [Namespace](https://namespace.so/) | 30-day trial | $100 for 50,000 minutes, then $0.008/min | 2x-10x faster | 250GB storage, SSH/VNC access |
@@ -107,6 +108,9 @@ Obviously this is a rather simplistic view of the cost comparison (as well as th
 _Note: This was initially released on **Sept 2nd 2025** but has since gained a lot more traffic than I've expected so I decided to try my best in keeping this article upated. (This changelog section details dates whenever I make an edit. Or you could just lookup the commit history of this on GitHub through the "Source" linked at the bottom.)_
 
 ## Changelog
+
+Dec 30th 2026
+- Added BuildPulse to windows runner
 
 Dec 11th 2026
 - Updated Depot (7-day trial, $0.006/min Linux overage, up to 3x faster)
